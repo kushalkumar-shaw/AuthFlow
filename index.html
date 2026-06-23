@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AuthFlow - Login & Registration</title>
+    <meta name="description" content="A responsive sliding login and registration form for AuthFlow.">
+    <!-- Google Fonts for Modern Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="auth-container">
+        <!-- Toggle Buttons for Login and Registration -->
+        <div class="toggle-buttons">
+            <div class="toggle-slider" id="toggle-slider"></div>
+            <button class="active" id="btn-login">Login</button>
+            <button id="btn-signup">Sign Up</button>
+        </div>
+        
+        <!-- Wrapper containing both forms -->
+        <div class="form-wrapper">
+            <div class="form-slider">
+                
+                <!-- Login Form -->
+                <form class="form login-form" id="login-form">
+                    <h2>Welcome Back</h2>
+                    <p>Enter your details to access your account.</p>
+                    
+                    <div class="input-group">
+                        <label for="login-email">Email Address</label>
+                        <input type="email" id="login-email" placeholder="john@example.com" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="login-password">Password</label>
+                        <input type="password" id="login-password" placeholder="••••••••" required>
+                    </div>
+                    
+                    <a href="#" class="forgot-pass">Forgot Password?</a>
+                    <button type="submit" class="submit-btn">Login to AuthFlow</button>
+                </form>
+
+                <!-- Registration Form -->
+                <form class="form signup-form" id="signup-form">
+                    <h2>Create Account</h2>
+                    <p>Join AuthFlow today to get started.</p>
+                    
+                    <div class="input-group">
+                        <label for="signup-name">Full Name</label>
+                        <input type="text" id="signup-name" placeholder="John Doe" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="signup-email">Email Address</label>
+                        <input type="email" id="signup-email" placeholder="john@example.com" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="signup-password">Password</label>
+                        <input type="password" id="signup-password" placeholder="••••••••" required>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Create Account</button>
+                </form>
+                
+            </div>
+        </div>
+    </div>
+
+    <!-- jQuery Library -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
